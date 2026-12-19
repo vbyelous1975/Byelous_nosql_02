@@ -1,0 +1,9 @@
+pinecone
+sentence-transformers
+rank-bm25==0.2.2
+kaggle
+pandas==3.0.3
+numpy==2.4.6
+tqdm==4.70.1
+pyarrow
+python-dotenv==1.2.4
